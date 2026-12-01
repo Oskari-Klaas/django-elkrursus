@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="et">
+
+<head>
+    <meta charset="UTF-8">
+    <title>{{ page_title }}</title>
+</head>
+
+<body>
+    <h1>{{ page_title }}</h1>
+
+    <ul>
+        {% for available in available %}
+        <li>
+            <strong>{{ available.title }}</strong> – {{ available.author }}
+            ({% if available.available %}Saadaval{% else %}Välja laenutatud{% endif %})
+        </li>
+        {% endfor %}
+    </ul>
+</body>
+
+</html>
